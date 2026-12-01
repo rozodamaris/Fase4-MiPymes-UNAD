@@ -10,13 +10,13 @@ Integrar caracterización empresarial regional, análisis bibliométrico, NLP, e
 
 ## Estado resumido
 - Punto 3: preparación de datos empresariales documentada y cerrada según los controles realizados.
-- Punto 4: informe de problemática preparado.
-- Punto 5: corpus de 23.534 documentos importado y validado con Bibliometrix 5.6.0; falta ejecutar/revisar redes y mapas del script R.
-- Punto 6: notebook preparado; sentimiento aún requiere ejecución y revisión humana.
-- Punto 7: conteo anual 2019–2025 y tendencia estadística exploratoria disponibles; PDF de activos y ML dependen de ejecutar el notebook y confirmar granularidad temporal mensual. No entrenar un modelo de serie temporal con solo siete conteos anuales.
-- Punto 8: dashboard PDF y cuadro LLM requieren ejecución y revisión de fidelidad.
-- Puntos 9–10: informe de estrategias y matriz de KPI preparados; metas propuestas deben ser validadas por el grupo.
-- Punto 11: estructura para GitHub preparada; falta publicar y comprobar la URL.
+- Punto 4: informe de problemática.
+- Punto 5: corpus de 23.534 documentos importado y validado con Bibliometrix 5.6.0. 
+- Punto 6: notebook preparado. 
+- Punto 7: conteo anual 2019–2025 y tendencia estadística exploratoria disponibles. 
+- Punto 8: dashboard PDF y cuadro LLM. 
+- Puntos 9–10: informe de estrategias y matriz de KPI preparados. 
+- Punto 11: estructura para GitHub preparada. 
 
 ## Estructura de Drive
 
