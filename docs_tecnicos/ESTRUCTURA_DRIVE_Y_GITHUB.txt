@@ -1,0 +1,74 @@
+ESTRUCTURA RECOMENDADA — FASE 4 UNAD
+
+1) CARPETA DE TRABAJO PRIVADA EN GOOGLE DRIVE
+
+My Drive/
+└── Fase4-MiPymes-UNAD/
+    ├── README.md
+    ├── .gitignore
+    ├── requirements_Fase4.txt
+    ├── datos/
+    │   ├── originales/
+    │   │   ├── 40-InformacionAfiliados-20260331-144232.xlsx
+    │   │   ├── Paquete_Datos_Fase4_MiPymes.zip
+    │   │   ├── Paquete_Datos_Fase4_MiPymes/
+    │   │   │   ├── csv/
+    │   │   │   └── documentacion/
+    │   │   └── scopus/
+    │   │       ├── scopus_mipymes_2019.csv
+    │   │       ├── scopus_mipymes_2020.csv
+    │   │       ├── scopus_mipymes_2021.csv
+    │   │       ├── scopus_mipymes_2022.csv
+    │   │       ├── scopus_mipymes_2023.csv
+    │   │       ├── scopus_mipymes_2024.csv
+    │   │       └── scopus_mipymes_2025.csv
+    │   └── procesados/
+    │       ├── corpus_scopus_bibliometrix_2019_2025.rds
+    │       ├── conciliacion_corpus_bibliometrix.csv
+    │       ├── campos_bibliograficos_disponibles.csv
+    │       ├── muestra_piloto_pertinencia_scopus_140_revision_final.csv
+    │       ├── revision_15_dudosos_scopus_resuelta.csv
+    │       ├── resumen_revision_pertinencia_scopus_140_FINAL.csv
+    │       ├── estimacion_ponderada_pertinencia_muestra_140.csv
+    │       └── Control_Revision_y_Resultados_Punto5_PRIVADO.xlsx
+    ├── notebooks/
+    │   └── Fase4_Puntos6a8_NLP_Modelacion_Dashboard.ipynb
+    ├── scripts/
+    │   └── Punto5_Redes_Mapas_Bibliometrix.R
+    ├── resultados/
+    │   ├── bibliometria_punto5/
+    │   ├── puntos6a8/
+    │   └── dashboard/
+    ├── documentos/
+    │   ├── Informes puntos 4, 5, 6–8 y 9–10 (Word/PDF disponibles)
+    │   ├── Matriz_Estrategias_KPI_y_Cierre_Fase4.xlsx
+    │   ├── Prompt_LLM_Interpretacion_Dashboard_Fase4.txt
+    │   └── ecuacion_scopus_v2_recomendada.txt
+    └── docs_tecnicos/
+        ├── EJECUCION_Y_PUBLICACION_PASO_A_PASO.md
+        └── README_Punto5.txt
+
+NOTA: los archivos originales y el RDS ya existentes se conservan en Drive; el ZIP de actualización no los contiene ni los reemplaza.
+
+2) REPOSITORIO PUBLICO GITHUB
+
+Fase4-MiPymes-UNAD_GitHub/
+├── README.md
+├── .gitignore
+├── requirements_Fase4.txt
+├── notebooks/
+│   └── Fase4_Puntos6a8_NLP_Modelacion_Dashboard.ipynb
+├── scripts/
+│   └── Punto5_Redes_Mapas_Bibliometrix.R
+├── documentos/
+│   ├── Informes Word/PDF puntos 4, 5, 6–8 y 9–10
+│   ├── Matriz_Estrategias_KPI_y_Cierre_Fase4.xlsx
+│   ├── Prompt LLM
+│   └── ecuación Scopus v2
+├── datos/
+│   ├── originales/README.md
+│   └── procesados/README.md
+├── resultados/README.md
+└── docs_tecnicos/EJECUCION_Y_PUBLICACION_PASO_A_PASO.md
+
+NO subir a GitHub: Excel empresarial original, CSV anuales de Scopus, RDS, muestra de 140 con títulos/resúmenes, libro de revisión privada, archivos de sentimiento por documento, identificadores personales/comerciales ni textos completos.

@@ -1,0 +1,35 @@
+TITLE-ABS-KEY(
+(
+  "small and medium-sized enterprise*"
+  OR "small and medium enterprise*"
+  OR "micro, small and medium-sized enterprise*"
+  OR "micro, small and medium enterprise*"
+  OR "small business*"
+  OR "small firm*"
+  OR "medium-sized firm*"
+  OR microenterprise*
+  OR "micro-enterprise*"
+  OR {SME} OR {SMEs} OR {MSME} OR {MSMEs}
+  OR "pequeñas y medianas empresas"
+  OR "pequenas y medianas empresas"
+  OR "micro, pequeñas y medianas empresas"
+  OR "micro, pequenas y medianas empresas"
+  OR "pequeñas empresas"
+  OR "pequenas empresas"
+  OR microempresa*
+  OR {PYME} OR {PYMES} OR {MIPYME} OR {MIPYMES}
+)
+AND
+(
+  competitiv* OR innovat* OR digital* OR "business performance"
+  OR productiv* OR resilien* OR financ* OR "business development"
+  OR competitividad OR innovacion OR "transformacion digital"
+  OR productividad OR resiliencia OR financiacion OR financiamiento
+  OR "desempeño empresarial" OR "desempeno empresarial"
+  OR "desarrollo empresarial"
+)
+)
+AND PUBYEAR > 2018
+AND PUBYEAR < 2026
+AND (LIMIT-TO(DOCTYPE, "ar") OR LIMIT-TO(DOCTYPE, "re"))
+AND (LIMIT-TO(LANGUAGE, "English") OR LIMIT-TO(LANGUAGE, "Spanish"))

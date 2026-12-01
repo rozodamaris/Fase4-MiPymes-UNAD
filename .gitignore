@@ -1,0 +1,42 @@
+# Datos originales y procesados: nunca publicar por defecto
+/datos/originales/**
+!/datos/originales/README_ARCHIVOS_ORIGINALES.md
+!/datos/originales/scopus/README_CSV_SCOPUS.md
+/datos/procesados/**
+!/datos/procesados/README_PRIVADO.md
+
+# Resultados sin revisión: no publicar por defecto
+/resultados/**
+!/resultados/README.md
+!/resultados/**/README*.md
+
+# Archivos sensibles o voluminosos
+*.rds
+*.RData
+*.rda
+*.parquet
+*.pkl
+*.joblib
+*scopus*.csv
+*muestra*.csv
+*resumenes*.csv
+*abstract*.csv
+*privado*.csv
+*identificable*.csv
+
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+*token*
+*secret*
+*credential*
+service-account*.json
+
+# Entornos y temporales
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
