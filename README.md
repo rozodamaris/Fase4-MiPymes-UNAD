@@ -2,7 +2,7 @@
 # Fase 4 UNAD — MiPymes en Villavicencio y el Meta
 integrantes: Carlos Alberto Carreño Pedraza
              Damaris Rozo Muñoz
-**Tutor: YEIME LEANDRO MUÑOZ SERNA
+**Tutor:** YEIME LEANDRO MUÑOZ SERNA
 **Curso:** Métodos Cuantitativos y Cualitativos para los Negocios (107071)  
 **Periodo bibliográfico:** Scopus 2019–2025  
 **Carpeta de trabajo Google Drive:** `/content/drive/MyDrive/Fase4-MiPymes-UNAD/`
